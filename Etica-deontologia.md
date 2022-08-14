@@ -1,0 +1,1 @@
+4- la responsabilidad es del programador por incumplimiento de la Ley 25.326. Articulo 5(consentimiento).
